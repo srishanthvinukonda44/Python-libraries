@@ -1,0 +1,23 @@
+import matplotlib.pyplot as plt
+'''months = [1, 2, 3, 4]
+sales = [200, 300, 400, 500]
+plt.plot(months, sales)
+plt.show()'''
+
+#scatter plot
+'''hours = [1, 2, 3, 4]
+scores = [40, 50, 65, 70, 85]
+plt.scatter(hours, scores)
+plt.show()'''
+#Bar chart
+'''products = ['Product A', 'Product B', 'Product C']
+sales = [300, 450, 200]
+plt.bar(products, sales)
+plt.show()'''
+
+#customaizing
+plt.plot(months, sales)
+plt.title('Monthly Sales')
+plt.xlabel('Months')
+plt.ylabel('Sales')
+plt.show()
