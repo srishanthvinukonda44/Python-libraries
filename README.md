@@ -81,23 +81,6 @@ Python-Libraries-for-ML/
 
 ---
 
-## ▶️ How to Run
-
-1. Open any notebook (`.ipynb`) from the folders above.
-2. Upload it to [Google Colab](https://colab.research.google.com/).
-3. Upload any dataset the notebook needs, then run the cells from top to bottom.
-
----
-
-## 🗺️ Learning Path
-
-```mermaid
-flowchart LR
-    A[Python Basics] --> B[NumPy] --> C[Pandas] --> D[Matplotlib] --> E[Scikit-learn] --> F[ML Algorithms]
-```
-
----
-
 ## 👨‍💻 About Me
 
 I am a Computer Science student interested in **Artificial Intelligence and Machine Learning**. I learn by writing code, and this repository records that practice as I build a strong foundation for real-world ML projects.
